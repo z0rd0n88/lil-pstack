@@ -85,5 +85,5 @@ Short list, no preamble:
 
 Role defaults, stamped from `plugins/lil-pstack/models.json` (edit there). A matching role line in `~/.claude/pstack-models.md` overrides each at runtime; see `/setup-pstack`.
 
-- reflect tooling: `claude-opus-5`
-- reflect judgment, divergent, synthesizer: `claude-opus-5`
+- reflect tooling: `opus`
+- reflect judgment, divergent, synthesizer: `opus`

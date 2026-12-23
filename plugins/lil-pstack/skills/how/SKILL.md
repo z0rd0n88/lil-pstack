@@ -138,6 +138,6 @@ Present the explanation first (from Step 1), then the critique verdict below it.
 
 Role defaults, stamped from `plugins/lil-pstack/models.json` (edit there). A matching role line in `~/.claude/pstack-models.md` overrides each at runtime; see `/setup-pstack`.
 
-- how explorer: `claude-opus-5`
-- how explainer: `claude-opus-5`
-- how critics: `claude-opus-5`, `claude-fable-5`, `claude-sonnet-5`
+- how explorer: `opus`
+- how explainer: `opus`
+- how critics: `opus`, `fable`, `sonnet`
