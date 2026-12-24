@@ -1,23 +1,20 @@
 {
-  "singleRoleDefault": "claude-opus-5",
-  "panel": ["claude-opus-5", "claude-fable-5", "claude-sonnet-5"],
+  "singleRoleDefault": "opus",
+  "panel": ["opus", "fable", "sonnet"],
   "available": [
-    { "label": "Opus 5", "slug": "claude-opus-5" },
-    { "label": "Opus 4.8", "slug": "claude-opus-4-8" },
-    { "label": "Opus 4.6", "slug": "claude-opus-4-6" },
-    { "label": "Fable 5", "slug": "claude-fable-5" },
-    { "label": "Sonnet 5", "slug": "claude-sonnet-5" },
-    { "label": "Sonnet 4.6", "slug": "claude-sonnet-4-6" },
-    { "label": "Haiku 4.5", "slug": "claude-haiku-4-5" }
+    { "label": "Opus", "slug": "opus" },
+    { "label": "Fable", "slug": "fable" },
+    { "label": "Sonnet", "slug": "sonnet" },
+    { "label": "Haiku", "slug": "haiku" }
   ],
   "roles": [
-    { "role": "how explorer", "models": ["claude-opus-5"], "skill": "how" },
-    { "role": "how explainer", "models": ["claude-opus-5"], "skill": "how" },
-    { "role": "how critics", "models": ["claude-opus-5", "claude-fable-5", "claude-sonnet-5"], "skill": "how" },
-    { "role": "why investigators", "models": ["claude-opus-5"], "skill": "why" },
-    { "role": "why synthesizer", "models": ["claude-opus-5"], "skill": "why" },
-    { "role": "reflect tooling", "models": ["claude-opus-5"], "skill": "reflect" },
-    { "role": "reflect judgment, divergent, synthesizer", "models": ["claude-opus-5"], "skill": "reflect" },
-    { "role": "interrogate reviewers", "models": ["claude-opus-5", "claude-fable-5", "claude-sonnet-5"], "skill": "interrogate" }
+    { "role": "how explorer", "models": ["opus"], "skill": "how" },
+    { "role": "how explainer", "models": ["opus"], "skill": "how" },
+    { "role": "how critics", "models": ["opus", "fable", "sonnet"], "skill": "how" },
+    { "role": "why investigators", "models": ["opus"], "skill": "why" },
+    { "role": "why synthesizer", "models": ["opus"], "skill": "why" },
+    { "role": "reflect tooling", "models": ["opus"], "skill": "reflect" },
+    { "role": "reflect judgment, divergent, synthesizer", "models": ["opus"], "skill": "reflect" },
+    { "role": "interrogate reviewers", "models": ["opus", "fable", "sonnet"], "skill": "interrogate" }
   ]
 }

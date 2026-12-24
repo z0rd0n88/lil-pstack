@@ -20,7 +20,7 @@ so the file is loaded as context for every session.
 
 ### 1. Detect available models
 
-Enumerate the model slugs you can pass to an `Agent` subagent in this session — that is the dependable source. The currently available Claude models and the default panel are listed in [Models](#models) below; the quad is chosen for cross-family, cross-tier diversity, and the single-role default stays out of the panels because it already covers the single-model roles. Ask the user to confirm or paste any additional slugs they want available. Never write a real slug you have not confirmed is available. The aliases `inherit-parent` and `auto` are always valid even though they are not detected slugs; both mean the role runs on the parent session's model, which the `Agent` call expresses by omitting `model`.
+Enumerate the model slugs you can pass to an `Agent` subagent in this session — that is the dependable source. The `Agent` tool takes a short name such as `opus`, which follows that family's newest model, not a full model ID such as `claude-opus-5-6`. The currently available Claude models and the default panel are listed in [Models](#models) below; the quad is chosen for cross-family, cross-tier diversity, and the single-role default stays out of the panels because it already covers the single-model roles. Ask the user to confirm or paste any additional slugs they want available. Never write a real slug you have not confirmed is available. The aliases `inherit-parent` and `auto` are always valid even though they are not detected slugs; both mean the role runs on the parent session's model, which the `Agent` call expresses by omitting `model`.
 
 ### 2. Load current state
 
@@ -43,14 +43,14 @@ Write `~/.claude/pstack-models.md` with the shape below. Overwrite the whole fil
 
 Per-role model overrides for pstack skills. Each pstack SKILL.md names its defaults in a Models section; the values here override those defaults. Delete a line to fall back to the skill default. A value of `inherit-parent` or `auto` runs that role on the parent session's model (the `Agent` call omits `model`); an alias entry in a panel list still counts toward that panel's fan-out.
 
-how explorer: claude-opus-5
-how explainer: claude-opus-5
-how critics: claude-opus-5, claude-fable-5, claude-sonnet-5
-why investigators: claude-opus-5
-why synthesizer: claude-opus-5
-reflect tooling: claude-opus-5
-reflect judgment, divergent, synthesizer: claude-opus-5
-interrogate reviewers: claude-opus-5, claude-fable-5, claude-sonnet-5
+how explorer: opus
+how explainer: opus
+how critics: opus, fable, sonnet
+why investigators: opus
+why synthesizer: opus
+reflect tooling: opus
+reflect judgment, divergent, synthesizer: opus
+interrogate reviewers: opus, fable, sonnet
 ```
 
 ### 6. Wire it in
@@ -65,6 +65,6 @@ Tell the user where the override was written and how it loads (via the `@` inclu
 
 Stamped from `plugins/lil-pstack/models.json` (edit there).
 
-- Available Claude models: Opus 5 (`claude-opus-5`), Opus 4.8 (`claude-opus-4-8`), Opus 4.6 (`claude-opus-4-6`), Fable 5 (`claude-fable-5`), Sonnet 5 (`claude-sonnet-5`), Sonnet 4.6 (`claude-sonnet-4-6`), Haiku 4.5 (`claude-haiku-4-5`)
-- Default panel: `claude-opus-5`, `claude-fable-5`, `claude-sonnet-5`
-- Single-role default: `claude-opus-5`
+- Available Claude models: Opus (`opus`), Fable (`fable`), Sonnet (`sonnet`), Haiku (`haiku`)
+- Default panel: `opus`, `fable`, `sonnet`
+- Single-role default: `opus`
